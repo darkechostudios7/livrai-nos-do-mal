@@ -19,6 +19,14 @@ Campanha de cerca de 5 horas, inspirada nos clássicos do survival horror.
 
 Mansão, casa escura e escola — corredores vermelhos, salas de aula vazias e um fantasma de vestido branco que aparece quando a bateria morre.
 
+### Primeira fase — a mansão
+
+![Exterior da mansão na chuva](imagens/exterior-mansao-chuva.png)
+![Átrio principal](imagens/atrio-principal.png)
+![Adega](imagens/adega-barris.png)
+![Escadaria](imagens/escadaria-interior.png)
+![Cave de pedra](imagens/cave-pedra.png)
+
 ## Acompanhe o desenvolvimento
 
 Eu mostro cada sistema funcionando nos devlogs:
